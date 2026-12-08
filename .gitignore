@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+crash.log
+.terraform.lock.hcl.bak
+build/
+
+# Prowler raw output (contains account IDs and ARNs; commit redacted summaries only)
+output/
+docs/results/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit credentials
+.env
+*.pem
+credentials*
+
+# macOS
+.DS_Store

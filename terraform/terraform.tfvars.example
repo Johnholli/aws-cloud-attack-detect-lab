@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars (gitignored) and fill in.
+alert_email          = "you@example.com"
+protected_principals = ["your-admin-user"] # the IAM user you run Terraform and Stratus as
+posture              = "weak"              # switch to "hardened" for the after scan
+enable_guardduty     = true  # false on the AWS Free plan (service not available there)
+enable_security_hub  = true  # false on the AWS Free plan; also turns off AWS Config
